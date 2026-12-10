@@ -40,3 +40,7 @@
 !.config/fastfetch
 !.config/fastfetch/config.jsonc
 
+# GitHub
+!.github/
+!.github/dependabot.yml
+
